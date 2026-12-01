@@ -37,6 +37,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="517" height="467" alt="Screenshot 2026-10-25 211818" src="https://github.com/user-attachments/assets/3bc991e6-97a4-401d-9195-073765bacfb4" />
 
 
 
@@ -64,6 +65,7 @@ Create detailed charts that…
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+<img width="532" height="447" alt="Screenshot 2026-12-01 142851" src="https://github.com/user-attachments/assets/9882f98e-bf30-4e0f-af48-9fa3cc422b9a" />
 
 
 
@@ -76,6 +78,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+<img width="683" height="451" alt="Screenshot 2026-12-01 143334" src="https://github.com/user-attachments/assets/0e48f1c2-165b-4b8e-aa78-e4cb44a74ab0" />
 
 
 
@@ -95,6 +98,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="339" height="450" alt="Screenshot 2026-12-01 143231" src="https://github.com/user-attachments/assets/88fb8f0a-e0c3-4dbd-919c-d9f3f9b3a1fd" />
 
 
 
@@ -116,6 +120,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="563" height="451" alt="Screenshot 2026-12-01 142920" src="https://github.com/user-attachments/assets/20631c76-30c3-4892-a60a-47f6eb393d4b" />
 
 
 
