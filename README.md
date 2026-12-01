@@ -58,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="690" height="454" alt="image" src="https://github.com/user-attachments/assets/4d9ac7ea-87cd-4e59-9180-5a2ffd25f380" />
 
 
 # COMMUNICTION DIAGRAM:
